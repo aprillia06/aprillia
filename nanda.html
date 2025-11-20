@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEFA SMK Negeri 1 Gondang Nganjuk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Poppins',sans-serif; line-height:1.6; color:#333; }
+        .container { max-width:1200px; margin:0 auto; padding:0 20px; }
+
+        /* Navbar */
+        .navbar { background:#1a5d38; padding:1rem 5%; position:fixed; width:100%; top:0; z-index:1000; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 15px rgba(0,0,0,0.2); }
+        .logo { display:flex; align-items:center; color:white; }
+        .logo img { width:50px; margin-right:12px; }
+        .nav-menu { list-style:none; display:flex; gap:30px; }
+        .nav-menu a { color:white; text-decoration:none; font-weight:500; }
+        .nav-menu a:hover { color:#ffd700; }
+        .hamburger { display:none; cursor:pointer; }
+        .hamburger span { display:block; width:25px; height:3px; background:white; margin:5px; transition:0.3s; }
+
+        /* Hero */
+        .hero { background:linear-gradient(rgba(26,93,56,0.85),rgba(26,93,56,0.85)), url('https://via.placeholder.com/1600x900/1a5d38/white?text=TEFA+SMKN+1+Gondang') center/cover no-repeat; height:100vh; display:flex; align-items:center; text-align:center; color:white; }
+        .hero-content h1 { font-size:3.5rem; }
+        .hero-content h1 span { color:#ffd700; }
+        .hero-content h2 { font-size:2rem; margin:10px 0; }
+        .btn-primary { display:inline-block; margin-top:20px; padding:12px 30px; background:#ffd700; color:#1a5d38; text-decoration:none; border-radius:5px; font-weight:600; transition:0.3s; }
+        .btn-primary:hover { background:#e6c200; }
+
+        /* Sections */
+        .section { padding:100px 0; }
+        .bg-light { background:#f8f9fa; }
+        .section-title { text-align:center; font-size:2.5rem; margin-bottom:50px; color:#1a5d38; }
+        .profil-grid, .jurusan-grid, .footer-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:40px; }
+        .card { background:white; padding:30px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); text-align:center; transition:0.3s; }
+        .card:hover { transform:translateY(-10px); }
+        .card i { color:#1a5d38; margin-bottom:20px; }
+        .info-list { list-style:none; }
+        .info-list li { margin:15px 0; font-size:1.1rem; }
+        .info-list i { color:#1a5d38; margin-right:10px; }
+        .visi-misi { background:white; padding:40px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1); max-width:900px; margin:0 auto; font-size:1.2rem; line-height:2; }
+
+        /* Footer */
+        footer { background:#1a5d38; color:white; padding:60px 0 20px; }
+        footer a { color:#ffd700; text-decoration:none; }
+        footer a:hover { text-decoration:underline; }
+        .copyright { text-align:center; margin-top:40px; font-size:0.9rem; }
+
+        /* Responsif */
+        @media (max-width:768px) {
+            .hamburger { display:block; }
+            .nav-menu { position:fixed; top:70px; right:-100%; width:70%; height:100vh; background:#1a5d38; flex-direction:column; padding:100px 30px; transition:0.5s; gap:40px; }
+            .nav-menu.active { right:0; }
+            .hamburger.active span:nth-child(2) { opacity:0; }
+            .hamburger.active span:nth-child(1) { transform:translateY(8px) rotate(45deg); }
+            .hamburger.active span:nth-child(3) { transform:translateY(-8px) rotate(-45deg); }
+            .hero-content h1 { font-size:2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://smkn1gondang.nganjuk.sch.id/wp-content/uploads/2023/06/logo-smkn1gondang.png" alt="Logo">
+            <h3>TEFA SMKN 1 GONDANG</h3>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#jurusan">Program Keahlian</a></li>
+            <li><a href="#tefa">Produk & Jasa</a></li>
+            <li><a href="#visi">Visi</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1>TEFA <span>SMK Negeri 1 Gondang</span></h1>
+            <h2>Nganjuk – Sekolah Pusat Keunggulan</h2>
+            <p>Belajar Sambil Berproduksi • Siap Kerja, Siap Wirausaha</p>
+            <a href="#jurusan" class="btn-primary">Lihat Program Keahlian</a>
+        </div>
+    </section>
+
+    <!-- Profil -->
+    <section id="profil" class="section">
+        <div class="container">
+            <h2 class="section-title">Profil Sekolah</h2>
+            <div class="profil-grid">
+                <div class="profil-text">
+                    <p><strong>SMK Negeri 1 Gondang Nganjuk</strong> adalah sekolah menengah kejuruan negeri yang telah ditetapkan sebagai <strong>Sekolah Pusat Keunggulan (SMK PK)</strong> dengan Teaching Factory aktif di hampir semua jurusan.</p>
+                    <br>
+                    <h3>Informasi Resmi</h3>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> <strong>Alamat:</strong> Jl. Raya Gondang Lengkong, Desa Balong Gebang, Kec. Gondang, Kab. Nganjuk, Jawa Timur – Kode, Kode Pos 64451</li>
+                        <li><i class="fas fa-school"></i> <strong>Status:</strong> Negeri</li>
+                        <li><i class="fas fa-award"></i> <strong>Penghargaan:</strong> Sekolah Pusat Keunggulan (SMK PK)</li>
+                    </ul>
+                </div>
+                <img src="https://via.placeholder.com/600x400/1a5d38/white?text=SMKN+1+Gondang+Nganjuk" alt="SMKN 1 Gondang">
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Keahlian -->
+    <section id="jurusan" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Program Keahlian</h2>
+            <div class="jurusan-grid">
+                <div class="card"><h3>ATPH</h3><p><strong>Agribisnis Tanaman Pangan & Hortikultura</strong><br>Budidaya tanaman, hidroponik, nursery</p></div>
+                <div class="card"><h3>APHP</h3><p><strong>Agribisnis Pengolahan Hasil Pertanian</strong><br>Pengolahan makanan & minuman</p></div>
+                <div class="card"><h3>ATU</h3><p><strong>Agribisnis Ternak Unggas</strong><br>Peternakan ayam & itik</p></div>
+                <div class="card"><h3>TKJ</h3><p><strong>Teknik Komputer & Jaringan</strong><br>Service komputer, jaringan, website</p></div>
+                <div class="card"><h3>TKR</h3><p><strong>Teknik Kendaraan Ringan Otomotif</strong><br>Service & perbaikan mobil</p></div>
+                <div class="card"><h3>TSM</h3><p><strong>Teknik & Bisnis Sepeda Motor</strong><br>Service motor & sparepart</p></div>
+                <div class="card"><h3>MP</h3><p><strong>Manajemen Perkantoran</strong><br>Administrasi & otomasi kantor</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk & Jasa TEFA -->
+    <section id="tefa" class="section">
+        <div class="container">
+            <h2 class="section-title">Produk & Jasa Teaching Factory</h2>
+            <div class="jurusan-grid">
+                <div class="card"><i class="fas fa-seedling fa-3x"></i><h3>ATPH • APHP</h3><p>Bibit tanaman, sayuran hidroponik, keripik, dodol, sirup, dll</p></div>
+                <div class="card"><i class="fas fa-egg fa-3x"></i><h3>ATU</h3><p>Telur ayam, DOC, ayam potong, pakan ternak</p></div>
+                <div class="card"><i class="fas fa-tools fa-3x"></i><h3>TKR • TSM</h3><p>Service mobil & motor, ganti oli, cuci steam</p></div>
+                <div class="card"><i class="fas fa-laptop-code fa-3x"></i><h3>TKJ</h3><p>Service komputer, instalasi WiFi, pembuatan website</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visi -->
+    <section id="visi" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Visi Sekolah</h2>
+            <div class="visi-misi">
+                <ul>
+                    <li>Terwujudnya sekolah yang berakhlak mulia, mandiri, terampil, kreatif, dan inovatif.</li>
+                    <li>Terwujudnya budaya peduli dan cinta lingkungan.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>TEFA SMKN 1 Gondang Nganjuk</h3>
+                    <p>Jl. Raya Gondang Lengkong, Desa Balong Gebang<br>Kec. Gondang, Kab. Nganjuk<br>Jawa Timur – Kode Pos 64451</p>
+                </div>
+                <div>
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-phone"></i> Telepon/Fax: (0358) 611606</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:smkn1gondang@yahoo.co.id">smkn1gondang@yahoo.co.id</a></p>
+                    <p><a href="https://www.instagram.com/smknegeri1gondangnganjuk/" target="_blank"><i class="fab fa-instagram"></i> @smknegeri1gondangnganjuk</a></p>
+                </div>
+                <div>
+                    <h3>Jam Operasional TEFA</h3>
+                    <p>Senin – Jumat : 08.00 – 15.00 WIB<br>Sabtu        : 08.00 – 12.00 WIB<br>Minggu & Libur Nasional: Tutup</p>
+                </div>
+            </div>
+            <p class="copyright">© 2025 TEFA SMK Negeri 1 Gondang Nganjuk – Sekolah Pusat Keunggulan</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+  </html>
